@@ -1,0 +1,534 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área Administrativa — Gestão de Conteúdos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e032184142de447===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'ice-tint': '#EAF1F8',
+        'amber-highlight': '#F59E0B',
+        'light-primary': '#001137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B2559',
+        'light-on-primary-container': '#DAE2FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB8',
+        'light-on-tertiary-container': '#2A1700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FE',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FAF8FE',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FAF8FE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F8',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7ED',
+        'light-surface-container-highest': '#E3E2E7',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E1E2ED',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D1',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B2C5FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B2C5FF',
+        'dark-on-primary': '#162E62',
+        'dark-primary-container': '#0B2559',
+        'dark-on-primary-container': '#DAE2FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#3C2300',
+        'dark-on-tertiary-container': '#FFDDB8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E2E7',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E12',
+        'dark-surface-container-low': '#1B1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2E',
+        'dark-surface-container-highest': '#343439',
+        'dark-on-surface': '#E3E2E7',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D1',
+        'dark-outline': '#8F909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E3E2E7',
+        'dark-inverse-on-surface': '#303034',
+        'dark-inverse-primary': '#485D93',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-flip': '360ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-flip': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Top Header -->
+    <header class="lg:hidden sticky top-0 z-30 flex items-center justify-between px-gutter-md py-gutter-sm bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">LearnFlow AI</span>
+      </div>
+      <button type="button" id="mobile-menu-btn" aria-label="Abrir navegação" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Left Sidebar (Shell Parity + Admin Link) -->
+    <aside id="app-sidebar" class="hidden lg:flex w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between px-gutter-sm pt-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+            </span>
+            <div>
+              <span class="block font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">LearnFlow AI</span>
+              <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Learning OS</span>
+            </div>
+          </div>
+        </div>
+
+        <nav aria-label="Navegação principal" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg">Dashboard</span>
+            </span>
+          </a>
+
+          <a href="../gamificacao/Gamificacao.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">emoji_events</span>
+              <span data-design-text-token="label-lg">Gamificação</span>
+            </span>
+            <span class="font-mono text-label-sm text-warning tabular-nums" data-design-text-token="label-sm">Nv. 12</span>
+          </a>
+
+          <a href="../mapas-mentais/MapasMentais.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">hub</span>
+              <span data-design-text-token="label-lg">Mapas Mentais</span>
+            </span>
+          </a>
+
+          <a href="../flashcards/Flashcards.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">style</span>
+              <span data-design-text-token="label-lg">Flashcards</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">12</span>
+            </span>
+          </a>
+
+          <a href="../dashboard/Dashboard.html#calendario" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg">Trilhas e Agenda</span>
+            </span>
+          </a>
+
+          <div class="pt-gutter-md mt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="px-gutter-md font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ADMINISTRAÇÃO</span>
+            <a href="../admin/AdminConteudos.html" aria-current="page" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">folder_managed</span>
+                <span data-design-text-token="label-lg">Conteúdos</span>
+              </span>
+            </a>
+            <a href="../admin/AdminDisciplinas.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+              <span class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+                <span data-design-text-token="label-lg">Disciplinas</span>
+              </span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+        <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg shrink-0">
+            <span data-design-text-token="label-lg">MC</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Marina Costa</p>
+            <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Admin • Curadoria</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0 p-gutter-md lg:p-gutter-xl max-w-[1280px] mx-auto w-full flex flex-col gap-gutter-lg">
+      <!-- Page Header -->
+      <header class="flex flex-col xl:flex-row xl:items-center justify-between gap-gutter-md">
+        <div>
+          <span class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-ice-tint text-light-primary font-label text-label-sm mb-gutter-xs" data-design-text-token="label-sm">Área Administrativa</span>
+          <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Gestão de Conteúdos e IA</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cadastre aulas, PDFs ou roteiros e gere automaticamente resumos, mapas mentais, flashcards e quizzes.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono text-label-md text-light-on-surface tabular-nums">
+            <span data-design-text-token="label-md">18 aulas ativas</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-md tabular-nums">
+            <span data-design-text-token="label-md">142 cartões gerados</span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Content Creation Form + AI Pipeline Preview -->
+      <section aria-label="Cadastro de novo conteúdo" class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Form Card (2 cols) -->
+        <form id="content-form" class="lg:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Inserir nova aula ou material</h2>
+            <span id="form-feedback" class="font-label text-label-md text-success" data-design-text-token="label-md"></span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <label for="input-subject" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Disciplina</label>
+                <a href="../admin/AdminDisciplinas.html" class="font-label text-label-sm text-light-secondary hover:underline" data-design-text-token="label-sm">+ Nova disciplina</a>
+              </div>
+              <select id="input-subject" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary">
+                <option value="Informática">Informática</option>
+                <option value="Língua Portuguesa">Língua Portuguesa</option>
+                <option value="Legislação">Legislação</option>
+                <option value="Direito Constitucional">Direito Constitucional</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="input-day" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Dia no Calendário</label>
+              <select id="input-day" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary">
+                <option value="DIA 09">DIA 09</option>
+                <option value="DIA 10">DIA 10</option>
+                <option value="DIA 11">DIA 11</option>
+                <option value="DIA 14 • Revisão">DIA 14 • Revisão</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="input-type" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Formato</label>
+              <select id="input-type" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary">
+                <option value="Aula regular">Aula regular</option>
+                <option value="Revisão">Revisão</option>
+                <option value="Revisão + Simulado">Revisão + Simulado</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="input-title" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Título da aula</label>
+            <input id="input-title" type="text" value="Aula 09 • Segurança da Informação e Criptografia" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary">
+          </div>
+
+          <!-- File Upload / Base Text -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="input-content" class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Conteúdo base, transcrição ou material de apoio</label>
+            <div class="p-gutter-md rounded-md border border-dashed border-light-outline-variant bg-ice-tint flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm mb-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">upload_file</span>
+                <div>
+                  <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Anexar PDF, slides ou link de vídeo</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">A IA extrai os conceitos-chave automaticamente.</p>
+                </div>
+              </div>
+              <button type="button" id="btn-mock-upload" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-md">Selecionar arquivo</span>
+              </button>
+            </div>
+            <textarea id="input-content" rows="3" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-light-secondary">Conceitos de confidencialidade, integridade, disponibilidade e autenticidade. Criptografia simétrica (AES) vs assimétrica (RSA), assinatura digital e certificados SSL/TLS.</textarea>
+          </div>
+
+          <!-- AI Auto-generation Toggles -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Gerar automaticamente com IA ao publicar</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-secondary focus:ring-light-secondary">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Resumo estruturado</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-secondary focus:ring-light-secondary">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Mapa Mental interativo</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-secondary focus:ring-light-secondary">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Baralho de Flashcards</span>
+              </label>
+              <label class="flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant cursor-pointer">
+                <input type="checkbox" checked class="rounded border-light-outline-variant text-light-secondary focus:ring-light-secondary">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Quiz Diagnóstico (10q)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm">
+            <button type="button" id="btn-save-draft" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Salvar rascunho</span>
+            </button>
+            <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg">Publicar e gerar com IA</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- AI Pipeline Status Card (1 col) -->
+        <aside aria-label="Pipeline de geração IA" class="bg-light-primary text-light-on-primary rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">neurology</span>
+              </span>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Esteira LearnFlow IA</h2>
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Conteúdo único, múltiplos formatos</p>
+              </div>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="p-gutter-sm rounded-md bg-light-primary-container flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-primary" data-design-text-token="label-md">1. Extração de conceitos</span>
+                <span class="font-mono text-label-sm text-amber-highlight" data-design-text-token="label-sm">Pronto</span>
+              </div>
+              <div class="p-gutter-sm rounded-md bg-light-primary-container flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-primary" data-design-text-token="label-md">2. Resumo + Mapa Mental</span>
+                <span id="pipe-map" class="font-mono text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Aguardando</span>
+              </div>
+              <div class="p-gutter-sm rounded-md bg-light-primary-container flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-primary" data-design-text-token="label-md">3. Flashcards + Quiz</span>
+                <span id="pipe-cards" class="font-mono text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Aguardando</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md">
+            Ao publicar, a aula entra automaticamente no Calendário de Estudos do aluno e libera os artefatos conectados.
+          </p>
+        </aside>
+      </section>
+
+      <!-- Published Content Table -->
+      <section aria-label="Conteúdos publicados" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Aulas e materiais cadastrados</h2>
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sincronizados com Dashboard, Mapas e Flashcards</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant">
+                <th class="py-gutter-sm pr-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Dia</th>
+                <th class="py-gutter-sm pr-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Aula e Disciplina</th>
+                <th class="py-gutter-sm pr-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Artefatos IA</th>
+                <th class="py-gutter-sm pr-gutter-md font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                <th class="py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Ações</th>
+              </tr>
+            </thead>
+            <tbody id="content-table-body" class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="py-gutter-md pr-gutter-md font-mono text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">DIA 04</td>
+                <td class="py-gutter-md pr-gutter-md">
+                  <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Aula 08 • Modelo OSI e TCP/IP</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Informática</p>
+                </td>
+                <td class="py-gutter-md pr-gutter-md">
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-ice-tint text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Resumo</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">Mapa (18)</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">12 cartões</span>
+                  </div>
+                </td>
+                <td class="py-gutter-md pr-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Publicado</span>
+                </td>
+                <td class="py-gutter-md text-right">
+                  <button type="button" class="font-label text-label-md text-light-secondary hover:underline" data-design-text-token="label-md">Editar</button>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="py-gutter-md pr-gutter-md font-mono text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">DIA 07</td>
+                <td class="py-gutter-md pr-gutter-md">
+                  <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Revisão 01 + Simulado Geral</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Multidisciplinar</p>
+                </td>
+                <td class="py-gutter-md pr-gutter-md">
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">24 cartões</span>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-ice-tint text-light-primary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">Simulado (30q)</span>
+                  </div>
+                </td>
+                <td class="py-gutter-md pr-gutter-md">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Agendado</span>
+                </td>
+                <td class="py-gutter-md text-right">
+                  <button type="button" class="font-label text-label-md text-light-secondary hover:underline" data-design-text-token="label-md">Editar</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const sidebar = document.getElementById('app-sidebar');
+    if (menuBtn && sidebar) {
+      menuBtn.addEventListener('click', () => {
+        sidebar.classList.toggle('hidden');
+        sidebar.classList.toggle('flex');
+      });
+    }
+
+    const form = document.getElementById('content-form');
+    const tableBody = document.getElementById('content-table-body');
+    const feedback = document.getElementById('form-feedback');
+    const pipeMap = document.getElementById('pipe-map');
+    const pipeCards = document.getElementById('pipe-cards');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const subject = document.getElementById('input-subject').value;
+      const day = document.getElementById('input-day').value;
+      const title = document.getElementById('input-title').value.trim() || 'Nova Aula';
+
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td class="py-gutter-md pr-gutter-md font-mono text-label-md text-light-primary tabular-nums">${day}</td>
+        <td class="py-gutter-md pr-gutter-md">
+          <p class="font-label text-label-lg text-light-on-surface">${title}</p>
+          <p class="font-body text-body-md text-light-on-surface-variant">${subject}</p>
+        </td>
+        <td class="py-gutter-md pr-gutter-md">
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-ice-tint text-light-primary font-label text-label-sm">Resumo</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Mapa (14)</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">10 cartões</span>
+          </div>
+        </td>
+        <td class="py-gutter-md pr-gutter-md">
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">Publicado</span>
+        </td>
+        <td class="py-gutter-md text-right">
+          <button type="button" class="font-label text-label-md text-light-secondary hover:underline">Editar</button>
+        </td>
+      `;
+      tableBody.prepend(tr);
+      pipeMap.textContent = 'Gerado';
+      pipeCards.textContent = 'Gerado';
+      feedback.textContent = 'Aula publicada e artefatos gerados pela IA.';
+    });
+
+    document.getElementById('btn-save-draft').addEventListener('click', () => {
+      feedback.textContent = 'Rascunho salvo.';
+    });
+  </script>
+
+
+</body></html>

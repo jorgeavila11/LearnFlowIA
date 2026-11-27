@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Integrado — LearnFlow AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e032184142de447===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'ice-tint': '#EAF1F8',
+        'amber-highlight': '#F59E0B',
+        'light-primary': '#001137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0B2559',
+        'light-on-primary-container': '#DAE2FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB8',
+        'light-on-tertiary-container': '#2A1700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FE',
+        'light-on-background': '#1B1B1F',
+        'light-surface': '#FAF8FE',
+        'light-surface-dim': '#DBD9DE',
+        'light-surface-bright': '#FAF8FE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F8',
+        'light-surface-container': '#EFEDF2',
+        'light-surface-container-high': '#E9E7ED',
+        'light-surface-container-highest': '#E3E2E7',
+        'light-on-surface': '#1B1B1F',
+        'light-surface-variant': '#E1E2ED',
+        'light-on-surface-variant': '#44464F',
+        'light-outline': '#757780',
+        'light-outline-variant': '#C5C6D1',
+        'light-inverse-surface': '#303034',
+        'light-inverse-on-surface': '#F2F0F5',
+        'light-inverse-primary': '#B2C5FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B2C5FF',
+        'dark-on-primary': '#162E62',
+        'dark-primary-container': '#0B2559',
+        'dark-on-primary-container': '#DAE2FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#3C2300',
+        'dark-on-tertiary-container': '#FFDDB8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E2E7',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393D',
+        'dark-surface-container-lowest': '#0D0E12',
+        'dark-surface-container-low': '#1B1B1F',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2E',
+        'dark-surface-container-highest': '#343439',
+        'dark-on-surface': '#E3E2E7',
+        'dark-surface-variant': '#44464F',
+        'dark-on-surface-variant': '#C5C6D1',
+        'dark-outline': '#8F909A',
+        'dark-outline-variant': '#44464F',
+        'dark-inverse-surface': '#E3E2E7',
+        'dark-inverse-on-surface': '#303034',
+        'dark-inverse-primary': '#485D93',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-flip': '360ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-flip': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-flip': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Mobile Top Header -->
+    <header class="lg:hidden sticky top-0 z-30 flex items-center justify-between px-gutter-md py-gutter-sm bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+        </span>
+        <span class="font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">LearnFlow AI</span>
+      </div>
+      <button type="button" id="mobile-menu-btn" aria-label="Abrir navegação" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Left Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex w-64 shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand -->
+        <div class="flex items-center justify-between px-gutter-sm pt-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+            </span>
+            <div>
+              <span class="block font-headline text-headline-sm text-light-primary" data-design-text-token="headline-sm">LearnFlow AI</span>
+              <span class="block font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Learning OS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Primary Nav -->
+        <nav aria-label="Navegação principal" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard/Dashboard.html" aria-current="page" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg">Dashboard</span>
+            </span>
+          </a>
+
+          <a href="../gamificacao/Gamificacao.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">emoji_events</span>
+              <span data-design-text-token="label-lg">Gamificação</span>
+            </span>
+            <span class="font-mono text-label-sm text-warning tabular-nums" data-design-text-token="label-sm">Nv. 12</span>
+          </a>
+
+          <a href="../mapas-mentais/MapasMentais.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">hub</span>
+              <span data-design-text-token="label-lg">Mapas Mentais</span>
+            </span>
+          </a>
+
+          <a href="../flashcards/Flashcards.html" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">style</span>
+              <span data-design-text-token="label-lg">Flashcards</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">12</span>
+            </span>
+          </a>
+
+          <a href="#calendario" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg">Trilhas e Agenda</span>
+            </span>
+          </a>
+
+          <a href="#quizzes" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">quiz</span>
+              <span data-design-text-token="label-lg">Quizzes IA</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Student Profile Footer -->
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+        <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-label-lg shrink-0">
+            <span data-design-text-token="label-lg">MC</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="font-label text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Marina Costa</p>
+            <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2.840 XP • 14 dias</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0 p-gutter-md lg:p-gutter-xl max-w-[1280px] mx-auto w-full flex flex-col gap-gutter-lg">
+      <!-- Top Header -->
+      <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Bom dia, Marina</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Seu sistema de aprendizado conectou a Aula 08 ao mapa mental, flashcards e revisão de hoje.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-md tabular-nums">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+            <span data-design-text-token="label-md">14 dias seguidos</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-md tabular-nums">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bolt</span>
+            <span data-design-text-token="label-md">2.840 XP</span>
+          </span>
+          <a href="../flashcards/Flashcards.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="label-lg">Iniciar revisão (12)</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Top Metrics Row (Gamification Summary) -->
+      <section aria-label="Resumo de progresso" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Nível atual</h2>
+            <span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">military_tech</span>
+          </header>
+          <div>
+            <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">Nível 12</p>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Faltam 360 XP para o Nível 13</p>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+            <div class="h-full rounded-full bg-light-secondary w-4/5"></div>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Meta diária</h2>
+            <span class="material-symbols-outlined text-success text-[20px]" aria-hidden="true">track_changes</span>
+          </header>
+          <div>
+            <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">45 / 60 min</p>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">18 de 20 flashcards concluídos</p>
+          </div>
+          <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+            <div class="h-full rounded-full bg-success w-3/4"></div>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Retenção espaçada</h2>
+            <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">psychology</span>
+          </header>
+          <div>
+            <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">86%</p>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">142 cartões dominados no mês</p>
+          </div>
+          <span class="inline-flex self-start items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">+4% esta semana</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Desafio semanal</h2>
+            <span class="material-symbols-outlined text-warning text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+          </header>
+          <div>
+            <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">24 / 30</p>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cartões sem erro (+200 XP)</p>
+          </div>
+          <a href="../gamificacao/Gamificacao.html" class="font-label text-label-md text-light-secondary hover:underline" data-design-text-token="label-md">Ver conquistas</a>
+        </article>
+      </section>
+
+      <!-- Unified Learning OS: Connected Lesson Hub + AI Recommendation -->
+      <section aria-label="Ecossistema de conteúdo conectado" class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Active Lesson Unified Outputs (2 cols) -->
+        <article class="lg:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-ice-tint text-light-primary font-label text-label-sm mb-gutter-xs" data-design-text-token="label-sm">
+                Aula 08 concluída • Informática
+              </span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Redes de Computadores: Modelo OSI e TCP/IP</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Um único conteúdo, quatro formas integradas de consolidar o aprendizado.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <!-- 1. Resumo IA -->
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">description</span>
+                  <span data-design-text-token="label-lg">Resumo Estruturado</span>
+                </span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Gerado</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">7 camadas do modelo OSI comparadas às 4 camadas da pilha TCP/IP.</p>
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Leitura de 3 min</span>
+            </div>
+
+            <!-- 2. Mapa Mental -->
+            <a href="../mapas-mentais/MapasMentais.html" class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change flex flex-col justify-between gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">hub</span>
+                  <span data-design-text-token="label-lg">Mapa Mental IA</span>
+                </span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">18 nós</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Explore ramificações por categoria de camada e edite subtópicos.</p>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Abrir mapa interativo</span>
+            </a>
+
+            <!-- 3. Flashcards -->
+            <a href="../flashcards/Flashcards.html" class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change flex flex-col justify-between gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">style</span>
+                  <span data-design-text-token="label-lg">Flashcards Espaçados</span>
+                </span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">12 hoje</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cartões gerados automaticamente da aula + cartões manuais.</p>
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Revisar baralho</span>
+            </a>
+
+            <!-- 4. Quiz -->
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col justify-between gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">quiz</span>
+                  <span data-design-text-token="label-lg">Quiz Diagnóstico</span>
+                </span>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">8 / 10</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">2 erros identificados na Camada de Transporte (TCP vs UDP).</p>
+              <span class="font-label text-label-md text-light-error" data-design-text-token="label-md">Reforço automático ativo</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- AI Recommendation Card (1 col) -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-primary text-light-on-primary rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+              </span>
+              <div>
+                <h2 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Recomendação da IA</h2>
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Baseada nos erros do último quiz</p>
+              </div>
+            </header>
+            <p class="font-body text-body-md text-light-on-primary text-pretty" data-design-text-token="body-md">
+              Você errou 2 questões sobre controle de fluxo e portas na Camada de Transporte. Separei 4 flashcards específicos e destaquei o ramo TCP vs UDP no seu mapa mental.
+            </p>
+          </div>
+          <footer class="flex flex-col gap-gutter-sm pt-gutter-sm">
+            <a href="../flashcards/Flashcards.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-amber-highlight text-light-primary font-label text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">style</span>
+              <span data-design-text-token="label-lg">Revisar 4 cartões críticos</span>
+            </a>
+            <a href="../mapas-mentais/MapasMentais.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full border border-light-on-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Ver ramo no Mapa Mental</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Study Calendar Strip (Inspired by calendario.png) -->
+      <section id="calendario" aria-label="Calendário semanal de estudos" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">CALENDÁRIO • DIAS 01 A 07</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md" data-design-text-token="label-md">Revisão + Simulado</span>
+          </div>
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Trilha Integrada • Semana 02</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-gutter-sm">
+          <!-- Day 1 -->
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-ice-tint flex flex-col">
+            <div class="bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs flex items-center justify-between">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 01</span>
+              <span class="material-symbols-outlined text-[14px] text-success-container" aria-hidden="true">check_circle</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Língua Portuguesa</span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Aula 05</span>
+            </div>
+          </div>
+
+          <!-- Day 2 -->
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-ice-tint flex flex-col">
+            <div class="bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs flex items-center justify-between">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 02</span>
+              <span class="material-symbols-outlined text-[14px] text-success-container" aria-hidden="true">check_circle</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Legislação</span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Aula 04</span>
+            </div>
+          </div>
+
+          <!-- Day 3 -->
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-ice-tint flex flex-col">
+            <div class="bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs flex items-center justify-between">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 03</span>
+              <span class="material-symbols-outlined text-[14px] text-success-container" aria-hidden="true">check_circle</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Informática</span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Aula 07</span>
+            </div>
+          </div>
+
+          <!-- Day 4 (Today) -->
+          <div class="rounded-md overflow-hidden border-2 border-light-secondary bg-light-surface-container-lowest flex flex-col">
+            <div class="bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs flex items-center justify-between">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 04 • HOJE</span>
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">bolt</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Informática</span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Aula 08</span>
+            </div>
+          </div>
+
+          <!-- Day 5 -->
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-ice-tint flex flex-col">
+            <div class="bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 05</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Língua Portuguesa</span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Aula 06</span>
+            </div>
+          </div>
+
+          <!-- Day 6 -->
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-ice-tint flex flex-col">
+            <div class="bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 06</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Legislação</span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">Aula 05</span>
+            </div>
+          </div>
+
+          <!-- Day 7 (Revision) -->
+          <div class="rounded-md overflow-hidden border border-amber-highlight bg-warning-container flex flex-col">
+            <div class="bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">DIA 07</span>
+            </div>
+            <div class="p-gutter-sm text-center flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-on-warning-container" data-design-text-token="label-lg">Revisão 01</span>
+              <span class="font-mono text-label-sm text-on-warning-container tabular-nums" data-design-text-token="label-sm">+ Simulado</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const sidebar = document.getElementById('app-sidebar');
+    if (menuBtn && sidebar) {
+      menuBtn.addEventListener('click', () => {
+        sidebar.classList.toggle('hidden');
+        sidebar.classList.toggle('flex');
+      });
+    }
+  </script>
+
+
+</body></html>

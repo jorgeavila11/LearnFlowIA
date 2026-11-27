@@ -1,0 +1,6 @@
+{
+  "name": "LearnFlow AI",
+  "description": "Sistema integrado de aprendizagem com dashboard, mapas mentais com IA, flashcards de revisão espaçada, gamificação, calendário de 35 dias e gestão administrativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
